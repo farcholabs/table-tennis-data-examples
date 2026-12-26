@@ -17,8 +17,8 @@ python calibration.py
 ```
 
 ```
-390 matches, 302 with a bet365 favourite before the start
-the price expected 178.0 favourites to win, 183 did
+390 matches, 326 with a bet365 favourite before the start
+the price expected 191.3 favourites to win, 191 did
 ```
 
 It takes the last bet365 price before each start, removes the bookmaker's margin and adds up the probabilities. The sum is how many favourites should have won if the price were right.
@@ -37,7 +37,7 @@ A key is free, with no card, and gives 100 requests a day: [get one](https://tab
 
 ## The sample
 
-Two complete days of Czech Liga Pro, 15 January and 10 December 2026: every match with its set scores, and 3,804 match-winner prices recorded before the start from bet365, Fonbet, DraftKings and bwin, each with the time it was set. Matches without a price are included, so nothing was selected for you.
+Two complete days of Czech Liga Pro, 15 January and 10 December 2026: every match with its set scores, and 3,432 match-winner prices recorded before the start from bet365, Fonbet, DraftKings and bwin, each with the time it was set. Matches without a price are included, so nothing was selected for you.
 
 - [Download it](https://tabletennisdata.dev/samples/tt-lossbeater-czech-sample.zip) (ZIP, 190 KB)
 - [What each column holds](https://tabletennisdata.dev/docs/table-tennis-dataset?utm_source=github&utm_medium=repo&utm_campaign=data-api)
