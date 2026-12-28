@@ -8,6 +8,16 @@ Small Python programs that read table tennis results, player history and bookmak
 | `client.py` | Lists today's matches of a league with the current price of each bookmaker | A free key |
 | `history.py` | Walks a range of finished matches, page by page, and does the same comparison on closing prices | A paid plan |
 
+## Watch it first
+
+| Video | What it shows |
+|---|---|
+| [Your first match in one minute](https://www.youtube.com/watch?v=MXVCTtGw-_k) | The free key, one request and the answer, field by field, then the same in Python |
+| [Asking Claude about a live match](https://www.youtube.com/watch?v=m5KuVucO7tY) | A real conversation over our MCP server, point by point |
+| [Live scores](https://tabletennisdata.dev/docs/changes?utm_source=github&utm_medium=repo&utm_campaign=data-api) | Asking again, reading only what changed, and the WebSocket |
+| [One match from open to close](https://tabletennisdata.dev/docs/odds-coverage?utm_source=github&utm_medium=repo&utm_campaign=data-api) | Every price change with its time, and the margin taken out in Python |
+| [A backtest without data leakage](https://tabletennisdata.dev/docs/datasets?utm_source=github&utm_medium=repo&utm_campaign=data-api) | Why each row stops one minute before the start, and how to check it in pandas |
+
 ## Run the first one now
 
 No key, no account and no packages:
