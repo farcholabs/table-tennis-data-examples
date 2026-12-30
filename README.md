@@ -57,6 +57,7 @@ Two complete days of Czech Liga Pro, 15 January and 10 December 2026: every matc
 - [API documentation](https://tabletennisdata.dev/docs?utm_source=github&utm_medium=repo&utm_campaign=data-api) and its [OpenAPI file](https://api.tt-lossbeater.com/openapi.json)
 - [Which share of matches had a price](https://tabletennisdata.dev/docs/odds-coverage?utm_source=github&utm_medium=repo&utm_campaign=data-api), by league and month, gaps included
 - [The API from Claude, Cursor and other assistants](https://tabletennisdata.dev/docs/mcp?utm_source=github&utm_medium=repo&utm_campaign=data-api), over MCP
+- [Tennis data examples](https://github.com/farcholabs/tennis-data-examples), in Python and JavaScript, for our other API
 
 The code is under the MIT license. The data is not covered by it: the [terms of service](https://tt-lossbeater.com/legal/terms-of-service) apply.
 
