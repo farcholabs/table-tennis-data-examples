@@ -14,9 +14,9 @@ Small Python programs that read table tennis results, player history and bookmak
 |---|---|
 | [Your first match in one minute](https://www.youtube.com/watch?v=MXVCTtGw-_k) | The free key, one request and the answer, field by field, then the same in Python |
 | [Asking Claude about a live match](https://www.youtube.com/watch?v=m5KuVucO7tY) | A real conversation over our MCP server, point by point |
-| [Live scores](https://tabletennisdata.dev/docs/changes?utm_source=github&utm_medium=repo&utm_campaign=data-api) | Asking again, reading only what changed, and the WebSocket |
-| [One match from open to close](https://tabletennisdata.dev/docs/odds-coverage?utm_source=github&utm_medium=repo&utm_campaign=data-api) | Every price change with its time, and the margin taken out in Python |
-| [A backtest without data leakage](https://tabletennisdata.dev/docs/datasets?utm_source=github&utm_medium=repo&utm_campaign=data-api) | Why each row stops one minute before the start, and how to check it in pandas |
+| [Live scores](https://www.youtube.com/watch?v=JG4lPy_NPyc) | Asking again, reading only what changed, and the WebSocket |
+| [One match from open to close](https://www.youtube.com/watch?v=FKYpx7QQ1Bo) | Every price change with its time, and the margin taken out in Python |
+| [A backtest without data leakage](https://www.youtube.com/watch?v=pvKdg4J3ruM) | Why each row stops one minute before the start, and how to check it in pandas |
 
 ## Run the first one now
 
